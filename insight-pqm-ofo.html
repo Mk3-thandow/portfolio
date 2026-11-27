@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapping qualifications to occupations | Thando Mkhabela</title>
+    <meta name="description" content="Why I built a framework that links what we teach to the jobs graduates can do.">
+    <meta name="author" content="Regomoditswe Nothando (Thando) Mkhabela">
+    <meta property="og:title" content="Mapping qualifications to occupations | Thando Mkhabela">
+    <meta property="og:description" content="Why I built a framework that links what we teach to the jobs graduates can do.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-nav="publications.html">
+
+    <!-- ===== Header ===== -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo"></a>
+
+            <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="experience.html">Experience</a>
+                <a href="skills.html">Skills</a>
+                <a href="publications.html">Publications</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <article class="article">
+            <div class="article-container">
+                <a href="publications.html#insights" class="back-link"><i class="fa-solid fa-arrow-left"></i> All insights</a>
+                <span class="eyebrow">Projects &middot; 5 min read</span>
+                <h1>Mapping qualifications to occupations</h1>
+                <p class="article-dek">Why I built a framework that links what we teach to the jobs graduates can do.</p>
+                <p class="article-byline">By Thando Mkhabela</p>
+
+                <div class="article-body">
+
+<p>
+    Universities speak in qualifications. Employers speak in occupations. For a long time I&rsquo;ve felt that a lot of the
+    graduate employment conversation gets lost between those two languages. The <strong>PQM-to-OFO Qualification Mapping
+    Framework</strong> is my attempt to translate between them.
+</p>
+
+<h2>Two frameworks, one question</h2>
+<p>
+    The <strong>PQM</strong> (Programme and Qualification Mix) is the approved list of qualifications a university may offer.
+    The <strong>OFO</strong> (Organising Framework for Occupations) is South Africa&rsquo;s national way of classifying jobs. Mapping one
+    onto the other answers a simple but powerful question: <em>which occupations does each of our programmes prepare
+    students for?</em>
+</p>
+
+<h2>How I built it</h2>
+<p>
+    I started from scratch in Excel, then moved to Power BI. The work involved:
+</p>
+<ul>
+    <li>Cleaning and structuring the qualification data, with <strong>data quality audits</strong> to catch gaps and inconsistencies.</li>
+    <li>Building the mapping logic and <strong>DAX measures</strong> so the results can be explored interactively.</li>
+    <li>Writing a <strong>methodology document</strong> so the process can be understood, repeated and challenged.</li>
+    <li>Designing a <strong>faculty survey instrument</strong>, because academics know their programmes best and their input keeps the mapping honest.</li>
+</ul>
+
+<h2>How the mapping works</h2>
+<p>
+    Matching qualifications to occupations by name doesn&rsquo;t work, because the two are classified on different logics.
+    Instead, I grouped the <strong>149 qualifications</strong> in the 2025 mix into <strong>20 qualification families</strong>.
+    Each family is linked to occupations once, through <strong>218 family-to-occupation links</strong>, and every
+    qualification inherits its family&rsquo;s links. That produces <strong>2,487 qualification-to-occupation rows</strong>,
+    keeps the mapping consistent and means new qualifications pick up the right links automatically.
+</p>
+<p>
+    Every link also carries a confidence rating. <strong>127 are High</strong>, meaning a direct career pathway.
+    <strong>91 are Medium</strong>, meaning a plausible but indirect route that needs more experience, registration or study.
+</p>
+
+<h2>What it shows</h2>
+<p>
+    We tested the qualification mix against the 2024 National List of Occupations in High Demand.
+    <strong>55.7% of the 350 high-demand occupations</strong> link to at least one current Walter Sisulu qualification,
+    and Health Sciences shows the strongest alignment.
+</p>
+<p>
+    The other <strong>155 occupations are documented as gaps</strong>, but they aren&rsquo;t all the same kind. Some are
+    trade and artisan roles, like electricians and plumbers, that belong to TVET colleges. Others are real professional
+    opportunities, such as pharmacy and biomedical engineering. Many gaps can be closed without new qualifications, by
+    strengthening existing programmes or offering short learning programmes.
+</p>
+
+<h2>Taking it to SAAIR</h2>
+<p>
+    In October 2026 I presented this work with colleagues at the <strong>33rd SAAIR Conference</strong> in East London.
+    Sharing it with other institutional researchers was a highlight, and the questions people asked showed me how
+    many universities are wrestling with the same issue.
+</p>
+
+<h2>What I learned</h2>
+<p>
+    Alignment is a planning tool, not a ranking of programmes. And the hardest part wasn&rsquo;t the dashboard. It was the definitions. Deciding what counts as a match, and documenting
+    why, took more thought than any DAX formula. Good analysis is often less about clever tools and more about clear,
+    defensible decisions.
+</p>
+
+                </div>
+                <div class="article-reports"><span>Read the full report</span><div class="btn-row"><a href="reports/pqm-n-oihd-qualification-alignment-report.pdf" target="_blank" rel="noopener" class="btn btn-outline"><i class="fa-solid fa-file-pdf"></i> Full report</a></div></div>
+
+                <div class="article-next">
+                    <span>Next insight</span>
+                    <a href="insight-dirisa-datathon.html">Four days, one dataset: my DIRISA Datathon experience <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span class="year">2026</span> Regomoditswe &ldquo;Thando&rdquo; Mkhabela. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/regomoditswe-mkhabela-06681125a/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://teravuna.co.za" target="_blank" rel="noopener">Teravuna Holdings</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

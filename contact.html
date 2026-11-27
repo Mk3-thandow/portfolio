@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Thando Mkhabela</title>
+    <meta name="description" content="Get in touch with Thando Mkhabela about data, research, business analysis or Teravuna.">
+    <meta name="author" content="Regomoditswe Nothando (Thando) Mkhabela">
+    <meta property="og:title" content="Contact | Thando Mkhabela">
+    <meta property="og:description" content="Get in touch with Thando Mkhabela about data, research, business analysis or Teravuna.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== Header ===== -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo"></a>
+
+            <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="navbar">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="experience.html">Experience</a>
+                <a href="skills.html">Skills</a>
+                <a href="publications.html">Publications</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow">Contact</span>
+                <h1>Let&rsquo;s <span class="gold">talk</span></h1>
+                <p>Whether it&rsquo;s a project, a collaboration or an opportunity, I&rsquo;d love to hear from you.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+
+                <div class="contact-info reveal">
+                    <h2 class="section-title">Get in touch</h2>
+                    <p>
+                        Send me a message using the form and I&rsquo;ll get back to you as soon as I can.
+                        You can also connect with me on social media.
+                    </p>
+                    <ul class="check-list">
+                        <li><strong>Based in</strong> East London, Eastern Cape</li>
+                        <li><strong>Open to</strong> data, research and business analysis work</li>
+                        <li><strong>Teravuna</strong> partnerships and enquiries welcome</li>
+                    </ul>
+
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/regomoditswe-mkhabela-06681125a/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/thandoh.co.za/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/mk3_thandow" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://teravuna.co.za" target="_blank" rel="noopener" aria-label="Teravuna Holdings website"><i class="fa-solid fa-seedling"></i></a>
+        </div>
+                </div>
+
+                <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/mgvllrjr" method="POST">
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="name">Full name</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email address</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="phone">Phone <span class="optional">(optional)</span></label>
+                            <input type="tel" id="phone" name="phone" autocomplete="tel">
+                        </div>
+                        <div class="field">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send message <i class="fa-solid fa-paper-plane"></i></button>
+
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span class="year">2026</span> Regomoditswe &ldquo;Thando&rdquo; Mkhabela. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/regomoditswe-mkhabela-06681125a/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://teravuna.co.za" target="_blank" rel="noopener">Teravuna Holdings</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
