@@ -1,9 +1,3 @@
-/* =========================================================
-   Thando Mkhabela — Personal Website scripts
-   One file for every page; each feature checks that its
-   elements exist before running.
-   ========================================================= */
-
 document.addEventListener('DOMContentLoaded', () => {
 
     /* ---------- 1. Mobile menu ---------- */
@@ -138,6 +132,44 @@ document.addEventListener('DOMContentLoaded', () => {
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = originalLabel;
             }
+        });
+    }
+    /* ---------- 8. Design gallery lightbox ---------- */
+    const lightbox = document.getElementById('lightbox');
+    const galleryItems = Array.from(document.querySelectorAll('.gallery-item'));
+
+    if (lightbox && galleryItems.length) {
+        const lbImg = lightbox.querySelector('img');
+        const lbCaption = lightbox.querySelector('figcaption');
+        let current = 0;
+
+        function show(index) {
+            current = (index + galleryItems.length) % galleryItems.length;
+            const item = galleryItems[current];
+            lbImg.src = item.dataset.full;
+            lbImg.alt = item.querySelector('img').alt;
+            lbCaption.innerHTML = item.dataset.caption;
+        }
+
+        galleryItems.forEach((item, i) => {
+            item.addEventListener('click', () => {
+                show(i);
+                if (typeof lightbox.showModal === 'function') lightbox.showModal();
+                else lightbox.setAttribute('open', '');
+            });
+        });
+
+        lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
+        lightbox.querySelector('.lightbox-prev').addEventListener('click', () => show(current - 1));
+        lightbox.querySelector('.lightbox-next').addEventListener('click', () => show(current + 1));
+
+        lightbox.addEventListener('click', event => {
+            if (event.target === lightbox) lightbox.close();
+        });
+
+        lightbox.addEventListener('keydown', event => {
+            if (event.key === 'ArrowLeft') show(current - 1);
+            if (event.key === 'ArrowRight') show(current + 1);
         });
     }
 });
