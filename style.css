@@ -1,8 +1,3 @@
-/* =========================================================
-   Thando Mkhabela — Personal Website
-   Palette: deep navy + gold
-   ========================================================= */
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap');
 
 /* ---------- 1. Variables ---------- */
@@ -1214,4 +1209,69 @@ main {
     text-transform: uppercase;
     color: var(--muted);
     margin-bottom: 1rem;
+}
+
+/* ---------- 19. Project team credits ---------- */
+.my-role {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    color: var(--text) !important;
+}
+
+.my-role i {
+    color: var(--gold);
+    margin-right: 0.35rem;
+}
+
+.team {
+    margin-top: 0.8rem;
+    border-top: 1px solid var(--line);
+    padding-top: 0.8rem;
+}
+
+.team summary {
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--gold-light);
+    list-style: none;
+}
+
+.team summary::-webkit-details-marker {
+    display: none;
+}
+
+.team summary::after {
+    content: ' +';
+}
+
+.team[open] summary::after {
+    content: ' −';
+}
+
+.team ul {
+    margin-top: 0.7rem;
+}
+
+.team li {
+    font-size: 0.82rem;
+    line-height: 1.6;
+    color: var(--muted);
+    margin-bottom: 0.45rem;
+}
+
+.team li strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* ---------- 20. Three-column grids ---------- */
+.card-grid.grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+@media (min-width: 981px) {
+    .card-grid.grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
